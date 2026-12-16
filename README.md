@@ -13,6 +13,8 @@ I'm open to **internships, open-source contributions and collaborative projects*
 
 ## Selected projects
 
+<img src="./project-showcase.svg" width="100%" alt="Animated isometric illustrations of AssetFlow approvals, Nemo streaming chat, and StatBot Pro analytics" />
+
 **AssetFlow** · Asset management  
 I built a multi-stage approval process for maintenance requests. Role-based permissions control who can approve each step, and WebSockets notify users as the request moves forward.  
 `FastAPI` `React` `PostgreSQL` `JWT` `WebSockets`
@@ -33,14 +35,16 @@ I used Streamlit to explore how people can ask questions about data in a chat in
 
 </details>
 
-## Tools I use
+## Technology stack
 
 | Area | Technologies |
 | --- | --- |
-| Web | React, JavaScript, HTML, CSS |
-| Backend | Python, FastAPI, Flask, Django |
-| Data | SQL, PostgreSQL, MongoDB, pandas, Matplotlib, Seaborn, Streamlit, Excel |
-| Development | Git, GitHub, VS Code, Postman, Vercel, Google Cloud, n8n |
+| Frontend | `React` `JavaScript` `HTML` `CSS` |
+| Backend | `Python` `FastAPI` `Flask` `Django` |
+| Databases | `SQL` `PostgreSQL` `MongoDB` |
+| Data & AI | `pandas` `Matplotlib` `Seaborn` `Streamlit` `Excel` |
+| Developer tools | `Git` `GitHub` `VS Code` `Postman` |
+| Platforms & automation | `Vercel` `Google Cloud` `n8n` |
 
 ## Experience
 
