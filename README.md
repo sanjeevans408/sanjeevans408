@@ -1,36 +1,72 @@
-<!-- SANJEEVAN M — GitHub Profile README Design palette: midnight navy + electric blue + violet + cyan --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=230&text=SANJEEVAN%20M&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=WEB%20DEVELOPMENT%20%E2%80%A2%20PYTHON%20%E2%80%A2%20AI%20PROJECTS&descSize=16&descAlignY=58&animation=fadeIn&color=0:111827,35:312e81,68:2563eb,100:06b6d4" width="100%" alt="Animated Sanjeevan M profile banner" /> </div> <div align="center"> <a href="https://sanjeevanm.vercel.app"> <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-06b6d4?style=for-the-badge&labelColor=111827" alt="Portfolio website" /> </a> <a href="mailto:sanjeevans408@gmail.com"> <img src="https://img.shields.io/badge/✉%20Email-Let's%20Connect-f97316?style=for-the-badge&labelColor=111827" alt="Email Sanjeevan" /> </a> <a href="https://www.linkedin.com/in/sanjeevantech"> <img src="https://img.shields.io/badge/LinkedIn-Connect-3b82f6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111827" alt="LinkedIn profile" /> </a> <a href="https://github.com/sanjeevans408"> <img src="https://img.shields.io/badge/GitHub-Follow-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="GitHub profile" /> </a> </div>
-<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=850&color=67E8F9&center=true&vCenter=true&repeat=true&width=850&height=60&lines=Building+useful+digital+experiences;Python+%7C+Full+Stack+%7C+AI-powered+projects;Learn.+Build.+Ship.+Improve." alt="Animated introduction: Python, full stack, and AI projects" /> </div> <p align="center"> <img src="https://img.shields.io/badge/🎓%20B.E.%20Computer%20Science-2023–2027-7c3aed?style=flat-square&labelColor=111827" alt="Computer Science student" /> <img src="https://img.shields.io/badge/📍%20Tamil%20Nadu-India-0891b2?style=flat-square&labelColor=111827" alt="Location" /> <img src="https://komarev.com/ghpvc/?username=sanjeevans408&style=flat-square&color=06b6d4&label=PROFILE+VIEWS" alt="Profile views" /> </p>
-✨ About Me
-I'm a Computer Science undergraduate interested in building useful web applications and Python-powered solutions. I enjoy working across the development process—from shaping a user interface to implementing backend logic, connecting data, and exploring AI-assisted features.
+<img src="./profile-header.svg" width="100%" alt="Sanjeevan M — Full-stack development and applied AI" />
 
-💻 Focus: Web development, Python, data visualization, and applied AI
-🧩 Approach: Build practical projects, solve problems, and improve through iteration
-🤝 Open to: Internships, collaborative projects, and open-source contributions
-🌐 Portfolio: sanjeevanm.vercel.app
-📬 Contact: sanjeevans408@gmail.com
-🧰 Technology Toolkit
-<p align="center"> <strong>LANGUAGES</strong><br/><br/> <img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Python, HTML, CSS, JavaScript" /> <br/><br/> <strong>WEB DEVELOPMENT</strong><br/><br/> <img src="https://skillicons.dev/icons?i=react,flask,django" alt="React, Flask, Django" /> <br/> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" /> <br/><br/> <strong>DATA & DATABASES</strong><br/><br/> <img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="PostgreSQL and MongoDB" /> <img src="https://img.shields.io/badge/SQL-2563eb?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" alt="Matplotlib" /> <img src="https://img.shields.io/badge/Seaborn-4c72b0?style=for-the-badge" alt="Seaborn" /> <br/><br/> <strong>TOOLS & PLATFORMS</strong><br/><br/> <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,gcp,postman" alt="Git, GitHub, VS Code, Vercel, Google Cloud, Postman" /> <br/> <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n automation" /> <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" /> </p>
-🚀 Projects I'm Proud Of
-<table> <tr> <td width="50%" valign="top"> <h3>🔧 AssetFlow</h3> <p><strong>Asset Management System</strong></p> <p>Backend features include JWT authentication, role-based access control, real-time WebSocket notifications, and a multi-stage maintenance approval workflow.</p> <p><sub>FastAPI · React · PostgreSQL · JWT · RBAC · WebSockets</sub></p> </td> <td width="50%" valign="top"> <h3>🤖 Nemo</h3> <p><strong>AI Chatbot Web App</strong></p> <p>A mobile-first Flask application with a chatbot experience powered by NVIDIA NIM and streaming AI responses.</p> <p><sub>Python · Flask · NVIDIA NIM</sub></p> </td> </tr> <tr> <td width="50%" valign="top"> <h3>📊 StatBot Pro</h3> <p><strong>Data-Oriented Chatbot</strong></p> <p>A general-purpose chatbot application developed to explore conversational interaction and data-focused workflows.</p> <p><sub>LLM tools · Streamlit</sub></p> </td> <td width="50%" valign="top"> <h3>🧠 DocuMind</h3> <p><strong>Multi-Purpose AI System</strong></p> <p>An AI-focused project developed during an 8-hour inter-department hackathon at the PSV Pre-Incubation Center.</p> <p><sub>AI · Hackathon · Rapid prototyping</sub></p> </td> </tr> <tr> <td colspan="2" valign="top"> <h3>🛡️ Smart Media Management & Moderation Pipeline</h3> <p>Designed a media management and moderation pipeline for the Cloudinary AI Hackathon 2026.</p> <p><sub>Cloudinary · AI-powered media workflows</sub></p> </td> </tr> </table>
-🔗 Explore my GitHub repositories for code and project updates.
+<p align="center">
+  <a href="https://sanjeevanm.vercel.app/"><strong>Portfolio</strong></a>　·　
+  <a href="https://www.linkedin.com/in/sanjeevantech"><strong>LinkedIn</strong></a>　·　
+  <a href="mailto:sanjeevans408@gmail.com"><strong>Email</strong></a>　·　
+  <a href="https://github.com/sanjeevans408?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-💼 Experience
-Role	Organization	Period
-Machine Learning Intern	InternPe	Jun 2026 – Aug 2026
-Python Development Intern	Infotact Solutions	Dec 2025 – Mar 2026
-Full Stack Development Intern	Tech Vedhu	Sep 2025 – Nov 2025
-Selected work: Built an email spam detector as an internship project and completed Python and full-stack development tasks across internship engagements.
+I'm **Sanjeevan**, a computer science student in Tamil Nadu, India. I build web apps with React and Python, from real-time maintenance approvals in AssetFlow to streaming AI conversations in Nemo.
 
-🏅 Certifications & Highlights
-Oracle Cloud Infrastructure 2025 Certified Foundations Associate
-Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
-SQL (Basic) — HackerRank
-Python 101 for Data Science — IBM Cognitive Class
-Google Analytics Certification
-Web Design & Development — Skill India Digital Hub (NSDC)
-Microsoft Advanced Excel — ITRONIX Solutions
-Participated in five hackathons, including DocuMind, MORROW 1.0, Cloudinary AI Hackathon 2026, HackACE 2026, and HackNIMA 2026
-Contributor — Open Source Connect Global 2026
-📊 GitHub at a Glance
-<div align="center"> <img height="175" src="https://github-readme-stats.vercel.app/api?username=sanjeevans408&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=E2E8F0" alt="GitHub statistics for Sanjeevan" /> <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjeevans408&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=E2E8F0" alt="Most used languages" /> </div> <div align="center"> <img width="90%" src="https://streak-stats.demolab.com?user=sanjeevans408&theme=tokyonight&hide_border=true&background=0B1020&ring=A78BFA&fire=FB7185&currStreakLabel=67E8F9" alt="GitHub contribution streak" /> </div> <div align="center"> <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanjeevans408&bg_color=0B1020&color=CBD5E1&line=8B5CF6&point=22D3EE&area=true&area_color=1D4ED8&hide_border=true" alt="GitHub contribution activity graph" /> </div>
-<div align="center"> <h3>💬 Let's Build Something Useful</h3> <p>Interested in working on web applications, Python tools, AI projects, or open source?</p> <a href="mailto:sanjeevans408@gmail.com"> <img src="https://img.shields.io/badge/Reach%20Out-Let's%20Collaborate-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Sanjeevan to collaborate" /> </a> <br/><br/> <img src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:06b6d4,45:2563eb,100:312e81" width="100%" alt="Colorful footer banner" /> <sub>Designed with focus • Built with curiosity • Updated as I learn</sub> </div>
+I'm open to **internships, open-source contributions and collaborative projects**.
+
+## Selected projects
+
+**AssetFlow** · Asset management  
+I built a multi-stage approval process for maintenance requests. Role-based permissions control who can approve each step, and WebSockets notify users as the request moves forward.  
+`FastAPI` `React` `PostgreSQL` `JWT` `WebSockets`
+
+**Nemo** · AI chatbot  
+I built a mobile-first chat interface that displays responses as NVIDIA NIM generates them.  
+`Python` `Flask` `NVIDIA NIM`
+
+**[StatBot Pro](https://github.com/sanjeevans408/statbot-pro)** · Data chatbot  
+I used Streamlit to explore how people can ask questions about data in a chat interface.  
+`Streamlit` `LLMs`
+
+<details>
+<summary><strong>Hackathon projects</strong> · DocuMind and media moderation</summary>
+
+- **DocuMind** — I prototyped a multipurpose AI system during an eight-hour hackathon at the PSV Pre-Incubation Center.
+- **Smart Media Management & Moderation Pipeline** — I designed an AI-assisted workflow for managing and moderating media for the Cloudinary AI Hackathon 2026.
+
+</details>
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Web | React, JavaScript, HTML, CSS |
+| Backend | Python, FastAPI, Flask, Django |
+| Data | SQL, PostgreSQL, MongoDB, pandas, Matplotlib, Seaborn, Streamlit, Excel |
+| Development | Git, GitHub, VS Code, Postman, Vercel, Google Cloud, n8n |
+
+## Experience
+
+| Internship | Organization | Dates |
+| --- | --- | --- |
+| Machine learning | InternPe | Jun – Aug 2026 |
+| Python development | Infotact Solutions | Dec 2025 – Mar 2026 |
+| Full-stack development | Tech Vedhu | Sep – Nov 2025 |
+
+One of my internship projects was an email spam detector.
+
+<details>
+<summary><strong>Certifications and community</strong></summary>
+
+- Oracle Cloud Infrastructure 2025 Certified Foundations Associate
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- SQL (Basic) — HackerRank
+- Python 101 for Data Science — IBM Cognitive Class
+- Google Analytics Certification
+- Web Design & Development — Skill India Digital Hub (NSDC)
+- Microsoft Advanced Excel — ITRONIX Solutions
+- Five hackathons including DocuMind, MORROW 1.0, Cloudinary AI Hackathon 2026, HackACE 2026 and HackNIMA 2026
+- Contributor at Open Source Connect Global 2026
+
+</details>
+
+---
+
+[Get in touch](mailto:sanjeevans408@gmail.com) · [Explore all repositories](https://github.com/sanjeevans408?tab=repositories)
