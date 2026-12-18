@@ -1,8 +1,4 @@
-<img src="./profile-header.svg" width="100%" alt="Sanjeevan M — Full-stack development and applied AI" />
-
-<p align="center">
-  <strong>Full Stack Developer &nbsp; · &nbsp; MERN &nbsp; · &nbsp; Python &nbsp; · &nbsp; Flutter</strong>
-</p>
+<img src="./profile-header.svg" width="100%" alt="Sanjeevan M — Full Stack Developer · Applied AI · MERN · Python · Flutter" />
 
 <p align="center">
   <a href="https://sanjeevanm.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-65F5E2?style=for-the-badge&amp;logo=vercel&amp;logoColor=080E21"></a>
@@ -15,29 +11,39 @@ Hi, I’m **Sanjeevan M**. I build real-time web apps and AI tools, from mainten
 
 I’m studying Computer Science and Engineering at PSV College of Engineering and Technology in Tamil Nadu, India. I graduate in **2027** and am open to **software engineering internships** and open-source collaborations.
 
-## Selected projects
+<a name="selected-projects"></a>
+
+## ![Selected projects](./section-titles.svg#s0)
 
 <img src="./project-showcase.svg" width="100%" alt="AssetFlow approval workflow, Nemo chat interface and StatBot Pro chart" />
 
-### AssetFlow
+<a name="assetflow"></a>
+
+### ![AssetFlow](./section-titles.svg#s6)
 
 Maintenance requests pass through several approval stages. I implemented role-based permissions for each stage and used WebSockets to show status changes without a page refresh.
 
 `FastAPI` `React` `PostgreSQL` `JWT` `WebSockets`
 
-### Nemo
+<a name="nemo"></a>
+
+### ![Nemo](./section-titles.svg#s7)
 
 I built a mobile-first chat interface that displays responses as NVIDIA NIM generates them. Users can start reading while the model is still writing.
 
 `Python` `Flask` `NVIDIA NIM`
 
-### [StatBot Pro](https://github.com/sanjeevans408/statbot-pro)
+<a name="statbot-pro"></a>
+
+### [![StatBot Pro](./section-titles.svg#s8)](https://github.com/sanjeevans408/statbot-pro)
 
 I prototyped a conversational interface for exploring datasets. Users ask questions in plain English through a Streamlit app.
 
 `Python` `Streamlit` `LLMs`
 
-## Internship experience
+<a name="internship-experience"></a>
+
+## ![Internship experience](./section-titles.svg#s1)
 
 <blockquote>
   <p>
@@ -56,7 +62,9 @@ I prototyped a conversational interface for exploring datasets. Users ask questi
 
 My internship projects included an email classifier for detecting spam.
 
-## Technical skills
+<a name="technical-skills"></a>
+
+## ![Technical skills](./section-titles.svg#s2)
 
 **Languages and web fundamentals**
 
@@ -76,7 +84,9 @@ My internship projects included an email classifier for detecting spam.
 
 **Data and AI** · SQL, pandas, Matplotlib, Seaborn, Streamlit, LangChain, Excel and n8n
 
-## Open source and hackathons
+<a name="open-source-and-hackathons"></a>
+
+## ![Open source and hackathons](./section-titles.svg#s3)
 
 I contributed to **Open Source Connect Global 2026** and participated in five hackathons, including MORROW 1.0, HackACE 2026 and HackNIMA 2026.
 
@@ -101,7 +111,9 @@ I contributed to **Open Source Connect Global 2026** and participated in five ha
 
 </details>
 
-## GitHub activity
+<a name="github-activity"></a>
+
+## ![GitHub activity](./section-titles.svg#s4)
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=sanjeevans408&amp;theme=tokyonight&amp;hide_border=true" alt="Sanjeevan’s GitHub contribution streak" />
@@ -109,7 +121,9 @@ I contributed to **Open Source Connect Global 2026** and participated in five ha
   <img src="https://komarev.com/ghpvc/?username=sanjeevans408&amp;style=flat-square&amp;color=524798" alt="Profile views" />
 </p>
 
-<h2 align="center">Let’s connect</h2>
+<a name="lets-connect"></a>
+
+<h2 align="center"><img src="./section-titles.svg#s5" alt="Let’s connect" /></h2>
 
 <p align="center">For internships, project ideas or open-source collaborations, reach me by email or on LinkedIn.</p>
 
