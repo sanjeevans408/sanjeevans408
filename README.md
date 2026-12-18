@@ -1,15 +1,19 @@
 <img src="./profile-header.svg" width="100%" alt="Sanjeevan M — Full-stack development and applied AI" />
 
 <p align="center">
-  <a href="https://sanjeevanm.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/sanjeevans408?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/sanjeevantech"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:sanjeevans408@gmail.com"><strong>Email</strong></a>
+  <strong>Full Stack Developer &nbsp; · &nbsp; MERN &nbsp; · &nbsp; Python &nbsp; · &nbsp; Flutter</strong>
 </p>
 
-I build **real-time web applications and AI tools** with React and Python. My recent work includes routing maintenance requests to the right approver and streaming AI responses to mobile browsers.
+<p align="center">
+  <a href="https://sanjeevanm.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-65F5E2?style=for-the-badge&amp;logo=vercel&amp;logoColor=080E21"></a>
+  <a href="https://www.linkedin.com/in/sanjeevantech"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-265BA8?style=for-the-badge"></a>
+  <a href="mailto:sanjeevans408@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-222B49?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://github.com/sanjeevans408?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-423785?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+</p>
 
-I’m pursuing a B.E. in Computer Science and Engineering at PSV College of Engineering and Technology in Tamil Nadu, India. I expect to graduate in **2027** and am open to **software engineering internships** and open-source collaborations.
+Hi, I’m **Sanjeevan M**. I build real-time web apps and AI tools, from maintenance approvals in AssetFlow to streaming chat in Nemo.
+
+I’m studying Computer Science and Engineering at PSV College of Engineering and Technology in Tamil Nadu, India. I graduate in **2027** and am open to **software engineering internships** and open-source collaborations.
 
 ## Selected projects
 
@@ -45,11 +49,23 @@ My internship projects included an email classifier for detecting spam.
 
 ## Technical skills
 
-- **Frontend** · React, JavaScript, HTML, CSS
-- **Backend** · Python, FastAPI, Flask, Django, WebSockets
-- **Databases** · SQL, PostgreSQL, MongoDB
-- **Data analysis** · pandas, Matplotlib, Seaborn, Streamlit, Excel
-- **Development and deployment** · Git, GitHub, VS Code, Postman, Vercel, Google Cloud, n8n
+**Languages and web fundamentals**
+
+<img src="https://skillicons.dev/icons?i=js,python,java,c,html,css&amp;theme=dark" height="40" alt="JavaScript, Python, Java, C, HTML and CSS" />
+
+**Web and mobile development**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,nextjs,flutter,tailwind,bootstrap&amp;theme=dark" height="40" alt="React, Node.js, Express, Next.js, Flutter, Tailwind CSS and Bootstrap" />
+
+**Python frameworks and databases**
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django,mongodb,postgres,mysql,firebase&amp;theme=dark" height="40" alt="FastAPI, Flask, Django, MongoDB, PostgreSQL, MySQL and Firebase" />
+
+**Tools and platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,gcp,vercel,androidstudio&amp;theme=dark" height="40" alt="Git, GitHub, VS Code, Postman, Google Cloud, Vercel and Android Studio" />
+
+**Data and AI** · SQL, pandas, Matplotlib, Seaborn, Streamlit, LangChain, Excel and n8n
 
 ## Open source and hackathons
 
@@ -76,6 +92,16 @@ I contributed to **Open Source Connect Global 2026** and participated in five ha
 
 </details>
 
----
+## GitHub activity
 
-**Contact** &nbsp; [sanjeevans408@gmail.com](mailto:sanjeevans408@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sanjeevantech)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sanjeevans408&amp;theme=tokyonight&amp;hide_border=true" alt="Sanjeevan’s GitHub contribution streak" />
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=sanjeevans408&amp;style=flat-square&amp;color=524798" alt="Profile views" />
+</p>
+
+## Connect
+
+[Email](mailto:sanjeevans408@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanjeevantech) · [Instagram](https://www.instagram.com/sanjeevan_official_74/) · [X](https://x.com/SanjeevanS19400) · [YouTube](https://youtube.com/@friends_gamerss)
+
+[Buy me a coffee](https://www.buymeacoffee.com/sanjeevan)
