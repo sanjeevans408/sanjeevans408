@@ -1,49 +1,36 @@
 <img src="./profile-header.svg" width="100%" alt="Sanjeevan M — Full Stack Developer · Applied AI · MERN · Python · Flutter" />
 
+I build **real-time web apps and AI tools** with React and Python. I’m a Computer Science and Engineering student at PSV College of Engineering and Technology in Tamil Nadu, India, graduating in **2027**.
+
+**Open to software engineering internships and open-source collaborations.**
+
 <p align="center">
-  <a href="https://sanjeevanm.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-65F5E2?style=for-the-badge&amp;logo=vercel&amp;logoColor=080E21"></a>
-  <a href="https://www.linkedin.com/in/sanjeevantech"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-265BA8?style=for-the-badge"></a>
-  <a href="mailto:sanjeevans408@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-222B49?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
-  <a href="https://github.com/sanjeevans408?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-423785?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://sanjeevanm.vercel.app/"><strong>View portfolio ↗</strong></a> &nbsp; · &nbsp; <a href="mailto:sanjeevans408@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/sanjeevantech">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/sanjeevans408?tab=repositories">Repositories</a>
 </p>
 
-Hi, I’m **Sanjeevan M**. I build real-time web apps and AI tools, from maintenance approvals in AssetFlow to streaming chat in Nemo.
-
-I’m studying Computer Science and Engineering at PSV College of Engineering and Technology in Tamil Nadu, India. I graduate in **2027** and am open to **software engineering internships** and open-source collaborations.
-
-<a name="selected-projects"></a>
-
-## ![Selected projects](./section-titles.svg#s0)
+## <img src="./section-icons.svg#projects" width="26" height="26" align="absmiddle" alt="" /> Selected projects
 
 <img src="./project-showcase.svg" width="100%" alt="AssetFlow approval workflow, Nemo chat interface and StatBot Pro chart" />
 
-<a name="assetflow"></a>
+### AssetFlow
 
-### ![AssetFlow](./section-titles.svg#s6)
-
-Maintenance requests pass through several approval stages. I implemented role-based permissions for each stage and used WebSockets to show status changes without a page refresh.
+I built a maintenance approval workflow that checks permissions at each step. WebSockets keep the request status up to date without a page refresh.
 
 `FastAPI` `React` `PostgreSQL` `JWT` `WebSockets`
 
-<a name="nemo"></a>
+### Nemo
 
-### ![Nemo](./section-titles.svg#s7)
-
-I built a mobile-first chat interface that displays responses as NVIDIA NIM generates them. Users can start reading while the model is still writing.
+I built a mobile chat interface that streams replies from NVIDIA NIM, so users can start reading before the full response arrives.
 
 `Python` `Flask` `NVIDIA NIM`
 
-<a name="statbot-pro"></a>
+### StatBot Pro
 
-### [![StatBot Pro](./section-titles.svg#s8)](https://github.com/sanjeevans408/statbot-pro)
+I prototyped a Streamlit app that lets people explore datasets by asking questions in plain English.
 
-I prototyped a conversational interface for exploring datasets. Users ask questions in plain English through a Streamlit app.
+`Python` `Streamlit` `LLMs` &nbsp; [View source ↗](https://github.com/sanjeevans408/statbot-pro)
 
-`Python` `Streamlit` `LLMs`
-
-<a name="internship-experience"></a>
-
-## ![Internship experience](./section-titles.svg#s1)
+## <img src="./section-icons.svg#experience" width="26" height="26" align="absmiddle" alt="" /> Internship experience
 
 <blockquote>
   <p>
@@ -62,9 +49,14 @@ I prototyped a conversational interface for exploring datasets. Users ask questi
 
 My internship projects included an email classifier for detecting spam.
 
-<a name="technical-skills"></a>
+## <img src="./section-icons.svg#skills" width="26" height="26" align="absmiddle" alt="" /> Technical skills
 
-## ![Technical skills](./section-titles.svg#s2)
+**Web and mobile** · React, Node.js, Express, Next.js and Flutter  
+**Python and data** · FastAPI, Flask, Django, pandas and SQL  
+**Databases** · PostgreSQL, MongoDB, MySQL and Firebase
+
+<details>
+<summary><strong>Full technology stack</strong></summary>
 
 **Languages and web fundamentals**
 
@@ -84,9 +76,9 @@ My internship projects included an email classifier for detecting spam.
 
 **Data and AI** · SQL, pandas, Matplotlib, Seaborn, Streamlit, LangChain, Excel and n8n
 
-<a name="open-source-and-hackathons"></a>
+</details>
 
-## ![Open source and hackathons](./section-titles.svg#s3)
+## <img src="./section-icons.svg#community" width="26" height="26" align="absmiddle" alt="" /> Open source and hackathons
 
 I contributed to **Open Source Connect Global 2026** and participated in five hackathons, including MORROW 1.0, HackACE 2026 and HackNIMA 2026.
 
@@ -111,9 +103,7 @@ I contributed to **Open Source Connect Global 2026** and participated in five ha
 
 </details>
 
-<a name="github-activity"></a>
-
-## ![GitHub activity](./section-titles.svg#s4)
+## <img src="./section-icons.svg#activity" width="26" height="26" align="absmiddle" alt="" /> GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=sanjeevans408&amp;theme=tokyonight&amp;hide_border=true" alt="Sanjeevan’s GitHub contribution streak" />
@@ -121,23 +111,13 @@ I contributed to **Open Source Connect Global 2026** and participated in five ha
   <img src="https://komarev.com/ghpvc/?username=sanjeevans408&amp;style=flat-square&amp;color=524798" alt="Profile views" />
 </p>
 
-<a name="lets-connect"></a>
+## <img src="./section-icons.svg#contact" width="26" height="26" align="absmiddle" alt="" /> Let’s connect
 
-<h2 align="center"><img src="./section-titles.svg#s5" alt="Let’s connect" /></h2>
-
-<p align="center">For internships, project ideas or open-source collaborations, reach me by email or on LinkedIn.</p>
+Have an internship opening or a project in mind? [Email me at sanjeevans408@gmail.com](mailto:sanjeevans408@gmail.com).
 
 <p align="center">
-  <a href="mailto:sanjeevans408@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-65F5E2?style=for-the-badge&amp;logo=gmail&amp;logoColor=080E21" /></a>
-  <a href="https://www.linkedin.com/in/sanjeevantech"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3456AC?style=for-the-badge" /></a>
-</p>
-
-<p align="center">
+  <a href="https://www.linkedin.com/in/sanjeevantech"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-171F39?style=for-the-badge" /></a>
   <a href="https://www.instagram.com/sanjeevan_official_74/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-171F39?style=for-the-badge&amp;logo=instagram&amp;logoColor=FF91B1" /></a>
   <a href="https://x.com/SanjeevanS19400"><img alt="X" src="https://img.shields.io/badge/X-171F39?style=for-the-badge&amp;logo=x&amp;logoColor=white" /></a>
   <a href="https://youtube.com/@friends_gamerss"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-171F39?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF767C" /></a>
-</p>
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/sanjeevan"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD67?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=111827" /></a>
 </p>
