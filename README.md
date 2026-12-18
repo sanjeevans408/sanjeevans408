@@ -100,8 +100,21 @@ I contributed to **Open Source Connect Global 2026** and participated in five ha
   <img src="https://komarev.com/ghpvc/?username=sanjeevans408&amp;style=flat-square&amp;color=524798" alt="Profile views" />
 </p>
 
-## Connect
+<h2 align="center">Let’s connect</h2>
 
-[Email](mailto:sanjeevans408@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanjeevantech) · [Instagram](https://www.instagram.com/sanjeevan_official_74/) · [X](https://x.com/SanjeevanS19400) · [YouTube](https://youtube.com/@friends_gamerss)
+<p align="center">For internships, project ideas or open-source collaborations, reach me by email or on LinkedIn.</p>
 
-[Buy me a coffee](https://www.buymeacoffee.com/sanjeevan)
+<p align="center">
+  <a href="mailto:sanjeevans408@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-65F5E2?style=for-the-badge&amp;logo=gmail&amp;logoColor=080E21" /></a>
+  <a href="https://www.linkedin.com/in/sanjeevantech"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3456AC?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/sanjeevan_official_74/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-171F39?style=for-the-badge&amp;logo=instagram&amp;logoColor=FF91B1" /></a>
+  <a href="https://x.com/SanjeevanS19400"><img alt="X" src="https://img.shields.io/badge/X-171F39?style=for-the-badge&amp;logo=x&amp;logoColor=white" /></a>
+  <a href="https://youtube.com/@friends_gamerss"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-171F39?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF767C" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/sanjeevan"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD67?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=111827" /></a>
+</p>
