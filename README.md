@@ -1,30 +1,36 @@
 <img src="./profile-header.svg" width="100%" alt="Sanjeevan M — Full-stack development and applied AI" />
 
 <p align="center">
-  <a href="https://sanjeevanm.vercel.app/"><strong>Portfolio</strong></a>　·　
-  <a href="https://www.linkedin.com/in/sanjeevantech"><strong>LinkedIn</strong></a>　·　
-  <a href="mailto:sanjeevans408@gmail.com"><strong>Email</strong></a>　·　
-  <a href="https://github.com/sanjeevans408?tab=repositories"><strong>Repositories</strong></a>
+  <strong>Computer Science · Tamil Nadu, India · Class of 2027</strong><br>
+  Open to internships, open-source work and collaborations
 </p>
 
-I'm **Sanjeevan**, a computer science student in Tamil Nadu, India. I build web apps with React and Python, from real-time maintenance approvals in AssetFlow to streaming AI conversations in Nemo.
-
-I'm open to **internships, open-source contributions and collaborative projects**.
+<p align="center">
+  <a href="https://sanjeevanm.vercel.app/"><strong>View portfolio ↗</strong></a>　 · 　<a href="https://www.linkedin.com/in/sanjeevantech">LinkedIn</a>　 · 　<a href="mailto:sanjeevans408@gmail.com">Email me</a>　 · 　<a href="https://github.com/sanjeevans408?tab=repositories">Repositories</a>
+</p>
 
 ## Selected projects
 
-<img src="./project-showcase.svg" width="100%" alt="Animated isometric illustrations of AssetFlow approvals, Nemo streaming chat, and StatBot Pro analytics" />
+I’m Sanjeevan. I use React and Python to build real-time web apps and AI tools.
 
-**AssetFlow** · Asset management  
-I built a multi-stage approval process for maintenance requests. Role-based permissions control who can approve each step, and WebSockets notify users as the request moves forward.  
+<img src="./project-showcase.svg" width="100%" alt="Animated isometric illustrations of AssetFlow, Nemo and StatBot Pro" />
+
+### 01　AssetFlow · Asset management
+
+I built a multi-stage workflow for maintenance requests. Each step checks who can approve it, and users see status changes without refreshing the page.
+
 `FastAPI` `React` `PostgreSQL` `JWT` `WebSockets`
 
-**Nemo** · AI chatbot  
-I built a mobile-first chat interface that displays responses as NVIDIA NIM generates them.  
+### 02　Nemo · AI chat
+
+I built a mobile-first chat interface that streams replies as NVIDIA NIM generates them, so people can read the first lines while the rest of the answer loads.
+
 `Python` `Flask` `NVIDIA NIM`
 
-**[StatBot Pro](https://github.com/sanjeevans408/statbot-pro)** · Data chatbot  
-I used Streamlit to explore how people can ask questions about data in a chat interface.  
+### 03　[StatBot Pro ↗](https://github.com/sanjeevans408/statbot-pro) · Data exploration
+
+I built a Streamlit prototype that lets people explore data by asking questions in plain English.
+
 `Streamlit` `LLMs`
 
 <details>
@@ -35,17 +41,6 @@ I used Streamlit to explore how people can ask questions about data in a chat in
 
 </details>
 
-## Technology stack
-
-| Area | Technologies |
-| --- | --- |
-| Frontend | `React` `JavaScript` `HTML` `CSS` |
-| Backend | `Python` `FastAPI` `Flask` `Django` |
-| Databases | `SQL` `PostgreSQL` `MongoDB` |
-| Data & AI | `pandas` `Matplotlib` `Seaborn` `Streamlit` `Excel` |
-| Developer tools | `Git` `GitHub` `VS Code` `Postman` |
-| Platforms & automation | `Vercel` `Google Cloud` `n8n` |
-
 ## Experience
 
 | Internship | Organization | Dates |
@@ -54,7 +49,18 @@ I used Streamlit to explore how people can ask questions about data in a chat in
 | Python development | Infotact Solutions | Dec 2025 – Mar 2026 |
 | Full-stack development | Tech Vedhu | Sep – Nov 2025 |
 
-One of my internship projects was an email spam detector.
+During one of these internships, I built an email spam detector.
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | `React` `JavaScript` `HTML` `CSS` |
+| Backend | `Python` `FastAPI` `Flask` `Django` |
+| Databases | `SQL` `PostgreSQL` `MongoDB` |
+| Data and AI | `pandas` `Matplotlib` `Seaborn` `Streamlit` `Excel` |
+| Developer tools | `Git` `GitHub` `VS Code` `Postman` |
+| Platforms | `Vercel` `Google Cloud` `n8n` |
 
 <details>
 <summary><strong>Certifications and community</strong></summary>
@@ -71,6 +77,9 @@ One of my internship projects was an email spam detector.
 
 </details>
 
----
+<h2 align="center">Let’s work together</h2>
 
-[Get in touch](mailto:sanjeevans408@gmail.com) · [Explore all repositories](https://github.com/sanjeevans408?tab=repositories)
+<p align="center">
+  Have an internship or an open-source project in mind?<br>
+  <a href="mailto:sanjeevans408@gmail.com"><strong>sanjeevans408@gmail.com</strong></a>　 · 　<a href="https://www.linkedin.com/in/sanjeevantech">Connect on LinkedIn ↗</a>
+</p>
