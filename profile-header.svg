@@ -22,13 +22,19 @@ text{font-family:Arial,sans-serif}
 @keyframes wave{0%,48%,100%{transform:rotate(5deg)}12%,36%{transform:rotate(26deg)}24%{transform:rotate(-4deg)}}
 @keyframes blink{0%,44%,49%,100%{transform:scaleY(1)}46%,47%{transform:scaleY(.09)}}
 .wave{animation:wave 4s ease-in-out infinite}.blink{animation:blink 4.7s ease-in-out infinite}
+@keyframes shine{0%,100%{fill:#f4f9ff}40%{fill:#85fff1}75%{fill:#c6bcff}}
+@keyframes glide{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+@keyframes emphasis{0%,100%{opacity:1}50%{opacity:.75}}
+.name{animation:shine 9s ease-in-out infinite}
+.role{animation:glide 6s ease-in-out infinite}
+.stack{animation:emphasis 4s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <g fill="#f4f9ff"><rect width="1080" height="360" rx="24" fill="#080e21"/><ellipse cx="806" cy="180" rx="380" ry="254" fill="url(#halo)"/><rect width="1080" height="360" rx="24" fill="url(#grid)"/>
-<g transform="translate(54 0)"><path d="M0 87h36" stroke="#60ffe3" stroke-width="4"/><text x="52" y="94" fill="#78f8eb" font-size="20" letter-spacing="3">@sanjeevans408</text>
-<text y="193" font-size="87" font-weight="700" letter-spacing="-4">Sanjeevan M<tspan fill="#71f6e1">.</tspan></text>
-<text y="245" font-size="29" fill="#d6e2ff">Full-stack development &amp; applied AI</text>
-<path d="M0 286h240" stroke="url(#a)" stroke-width="4" stroke-linecap="round" class="pulse"/></g>
+<g transform="translate(54 0)"><path d="M0 87h36" stroke="#60ffe3" stroke-width="4"/><text class="stack" x="52" y="94" fill="#78f8eb" font-size="20" letter-spacing="3">@sanjeevans408</text>
+<text class="name" y="193" font-size="87" font-weight="700" letter-spacing="-4">Sanjeevan M<tspan fill="#71f6e1">.</tspan></text>
+<text class="role" y="245" font-size="29" fill="#d6e2ff">Full Stack Developer · Applied AI</text>
+<path d="M0 281h32" stroke="#79ffed" stroke-width="3"/><text x="48" y="289" class="stack" font-size="22" font-weight="bold" letter-spacing="2" fill="url(#a)">MERN  ·  Python  ·  Flutter</text></g>
 <g transform="translate(798 185)">
 <ellipse cy="138" rx="82" ry="10" fill="#080e24" opacity=".72"/><ellipse cy="138" rx="59" ry="6" stroke="#69eaff" class="pulse" fill="none"/>
 <path d="M-168 -61h20m-10 -10v20M176 62h16m-8 -8v16M125 -116h14m-7 -7v14" stroke="#83ffef" stroke-width="3" class="pulse"/>
