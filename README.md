@@ -39,11 +39,20 @@ I prototyped a conversational interface for exploring datasets. Users ask questi
 
 ## Internship experience
 
-| Organization | Focus | Period |
-| --- | --- | --- |
-| **InternPe** | Machine learning | Jun – Aug 2026 |
-| **Infotact Solutions** | Python development | Dec 2025 – Mar 2026 |
-| **Tech Vedhu** | Full-stack development | Sep – Nov 2025 |
+<blockquote>
+  <p>
+    <img src="https://img.shields.io/badge/Jun%20%E2%80%93%20Aug%202026-65F5E2?style=flat-square" alt="Jun – Aug 2026" /><br>
+    <strong>InternPe</strong> &nbsp; · &nbsp; Machine learning
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Dec%202025%20%E2%80%93%20Mar%202026-82C8FF?style=flat-square" alt="Dec 2025 – Mar 2026" /><br>
+    <strong>Infotact Solutions</strong> &nbsp; · &nbsp; Python development
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Sep%20%E2%80%93%20Nov%202025-BBAAFF?style=flat-square" alt="Sep – Nov 2025" /><br>
+    <strong>Tech Vedhu</strong> &nbsp; · &nbsp; Full-stack development
+  </p>
+</blockquote>
 
 My internship projects included an email classifier for detecting spam.
 
