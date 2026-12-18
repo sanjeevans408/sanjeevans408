@@ -1,86 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="370" viewBox="0 0 1050 370" role="img" aria-labelledby="title description">
-  <title id="title">Project showcase</title>
-  <desc id="description">Three stylized illustrations representing AssetFlow approvals, Nemo AI chat, and StatBot Pro analytics.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111e39"/><stop offset="1" stop-color="#090e20"/></linearGradient>
-    <linearGradient id="rim"><stop stop-color="#47e9ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
-    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#274d75"/><stop offset="1" stop-color="#20244d"/></linearGradient>
-    <linearGradient id="purple" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#6552dd"/></linearGradient>
-    <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#70e6ff"/><stop offset="1" stop-color="#3985d7"/></linearGradient>
-    <radialGradient id="halo"><stop stop-color="#468ad9" stop-opacity=".36"/><stop offset="1" stop-color="#468ad9" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="56" height="28" patternUnits="userSpaceOnUse"><path d="M0 14 28 0 56 14 28 28Z" fill="none" stroke="#638fee" stroke-opacity=".16"/></pattern>
-    <g id="panel"><rect width="334" height="366" rx="22" fill="url(#bg)" stroke="#314467" stroke-width="1.5"/><ellipse cx="167" cy="158" rx="158" ry="114" fill="url(#halo)"/><path d="M16 170 167 94 318 170 167 246Z" fill="url(#grid)"/><path d="M23 265H311" stroke="#30405e"/></g>
-    <style>
-      .hover{animation:bob 6s ease-in-out infinite}
-      .delay{animation-delay:-2s}
-      .late{animation-delay:-4s}
-      .glint{animation:twinkle 3.5s ease-in-out infinite}
-      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-      @keyframes twinkle{0%,100%{opacity:.55}50%{opacity:1}}
-      @media(prefers-reduced-motion:reduce){.hover,.glint{animation:none}}
-      text{font-family:Arial,sans-serif}
-    </style>
-  </defs>
-  <g transform="translate(1 2)">
-    <use href="#panel"/>
-    <g transform="translate(167 143)">
-      <ellipse cy="76" rx="110" ry="30" fill="#050a17" opacity=".65"/>
-      <g class="hover">
-        <path d="m-104-49 164-24 44 34v101l-164 28-44-32Z" fill="#132440" stroke="#4fa0e0" stroke-width="2"/>
-        <path d="m-104-49 164-24v101l-164 30Z" fill="url(#glass)" stroke="#6fbdff" stroke-width="2"/>
-        <path d="m60-73 44 34V62L60 28Z" fill="#202454" stroke="#7a8de8" stroke-width="2"/>
-        <path d="m-104 58 164-30 44 34-164 28Z" fill="#1e3670" stroke="#667ee6" stroke-width="2"/>
-        <path d="m-89-35 134-20" stroke="#86bbfc" stroke-width="3" stroke-linecap="round"/>
-        <g stroke="#63e6f5" stroke-width="2.5" fill="#14263e">
-          <path d="m-72-11 39-7v25l-39 7z"/><path d="m-11-22 39-7V-4l-39 7z"/>
-          <path d="m-33-5 22-4" fill="none"/><path d="m28-16 9-2" fill="none"/>
-        </g>
-        <g stroke="#8ad4f8" stroke-width="3" stroke-linecap="round"><path d="m-69 33 87-16"/><path d="m-69 42 58-11" opacity=".45"/></g>
-        <g transform="translate(75 -49)"><circle r="33" fill="#112e42" stroke="#55e6d9" stroke-width="2.5"/><path d="m-15 1 10 10 21-23" stroke="#76ffda" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
-      </g>
-      <path class="glint" d="M-131-54v22m-11-11h22" stroke="#5deaff" stroke-width="3" stroke-linecap="round"/>
-    </g>
-    <text x="24" y="306" font-size="31" font-weight="700" fill="#f4f8ff">AssetFlow</text>
-    <text x="25" y="336" font-size="19" fill="#a9c8e9">Asset management</text>
-  </g>
-  <g transform="translate(358 2)">
-    <use href="#panel"/>
-    <g transform="translate(167 144)">
-      <ellipse cy="78" rx="102" ry="30" fill="#050a17" opacity=".65"/>
-      <g class="hover delay">
-        <path d="m-78-89 18-9h126q19 0 19 20v155q0 16-16 16H-55L-78 82Z" fill="#232c63" stroke="#8c84ef" stroke-width="2"/>
-        <rect x="-83" y="-91" width="140" height="178" rx="16" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.5"/>
-        <rect x="-72" y="-79" width="118" height="153" rx="10" fill="#102039"/>
-        <path d="M-26-69H3" stroke="#7895c3" stroke-width="4" stroke-linecap="round"/>
-        <rect x="-57" y="-48" width="84" height="33" rx="8" fill="#204363"/>
-        <path d="M-47-35h52m-52 9h36" stroke="#a0ddfa" stroke-width="3" stroke-linecap="round"/>
-        <rect x="-35" y="-3" width="66" height="24" rx="7" fill="#6552b7"/>
-        <path d="M-24 9H20" stroke="#e4d7ff" stroke-width="3" stroke-linecap="round"/>
-        <rect x="-57" y="33" width="59" height="24" rx="7" fill="#264363"/>
-        <g fill="#9cddff" class="glint"><circle cx="-43" cy="45" r="3"/><circle cx="-28" cy="45" r="3"/><circle cx="-13" cy="45" r="3"/></g>
-        <g transform="translate(69 -36)"><path d="M0-45 13-13 45 0 13 13 0 45-13 13-45 0-13-13Z" fill="url(#purple)" stroke="#e0d9ff" stroke-width="2"/><path d="M0-45V0H45L13-13ZM0 0V45L-13 13-45 0Z" fill="#ded7ff" opacity=".35"/></g>
-      </g>
-      <path class="glint" d="M-116 24v22m-11-11h22" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
-    </g>
-    <text x="24" y="306" font-size="31" font-weight="700" fill="#f4f8ff">Nemo</text>
-    <text x="25" y="336" font-size="19" fill="#a9c8e9">Streaming AI chatbot</text>
-  </g>
-  <g transform="translate(715 2)">
-    <use href="#panel"/>
-    <g transform="translate(167 150)">
-      <ellipse cy="72" rx="108" ry="31" fill="#050a17" opacity=".65"/>
-      <g class="hover late">
-        <path d="M-116 18 0-40 116 18 0 76Z" fill="#1a2d52" stroke="#6193dc" stroke-width="2"/>
-        <path d="M-116 18 0 76v12l-116-58Z" fill="#152342" stroke="#3b6f9f" stroke-width="1.5"/><path d="M0 76 116 18v12L0 88Z" fill="#2c3365" stroke="#6b75be" stroke-width="1.5"/>
-        <g transform="translate(-65 23)"><path d="M-17-27 0-36 17-27 0-18Z" fill="#a3eaff"/><path d="M-17-27 0-18v48l-17-9Z" fill="#3988c7"/><path d="M0-18 17-27v48L0 30Z" fill="#28549f"/></g>
-        <g transform="translate(-16 6)"><path d="M-17-45 0-54 17-45 0-36Z" fill="#b5adff"/><path d="M-17-45 0-36v66l-17-9Z" fill="#7c73d9"/><path d="M0-36 17-45v66L0 30Z" fill="#5245ac"/></g>
-        <g transform="translate(33 -11)"><path d="M-17-72 0-81 17-72 0-63Z" fill="#a3eaff"/><path d="M-17-72 0-63v93l-17-9Z" fill="#3988c7"/><path d="M0-63 17-72v93L0 30Z" fill="#28549f"/></g>
-        <path d="M-81-22-34-66 13-53 63-99" stroke="#6ce5f9" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-        <g fill="#b6f8ff" stroke="#1f4960" stroke-width="1"><circle cx="-81" cy="-22" r="5"/><circle cx="-34" cy="-66" r="5"/><circle cx="13" cy="-53" r="5"/><circle cx="63" cy="-99" r="5"/></g>
-        <g class="glint"><path d="M94-66v22m-11-11h22" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/></g>
-      </g>
-    </g>
-    <text x="24" y="306" font-size="31" font-weight="700" fill="#f4f8ff">StatBot Pro</text>
-    <text x="25" y="336" font-size="19" fill="#a9c8e9">Data-oriented chatbot</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="392" viewBox="0 0 1080 392">
+<title>AssetFlow approvals, Nemo streaming chat and StatBot Pro analytics</title>
+<defs>
+<linearGradient id="a" x2="1" y2=".6"><stop stop-color="#78ffef"/><stop offset=".48" stop-color="#60beff"/><stop offset="1" stop-color="#b093ff"/></linearGradient>
+<linearGradient id="b" x2=".3" y2="1"><stop stop-color="#358acd"/><stop offset="1" stop-color="#132455"/></linearGradient>
+<linearGradient id="c" x2="1" y2=".8"><stop stop-color="#7560e7"/><stop offset="1" stop-color="#332470"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#4746af"/><stop offset="1" stop-color="#0a1025" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="84" height="42" patternUnits="userSpaceOnUse"><path d="M0 21 42 0 84 21 42 42Z" fill="none" stroke="#859bff" stroke-opacity=".09"/></pattern>
+</defs>
+<style>
+text{font-family:Arial,sans-serif}
+@keyframes float{50%{transform:translateY(-13px)}}
+@keyframes lift{40%,60%{transform:translateY(-24px)}}
+@keyframes fall{40%,60%{transform:translateY(24px)}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes orbit{to{stroke-dashoffset:-880}}
+@keyframes grow{0%,100%{transform:scaleY(.38)}50%{transform:scaleY(1)}}
+@keyframes type{0%,10%{transform:scaleX(.08)}65%,100%{transform:scaleX(1)}}
+.float{animation:float 4s ease-in-out infinite}.up{animation:lift 5s ease-in-out infinite}.down{animation:fall 5s ease-in-out infinite}.pulse{animation:pulse 2s ease-in-out infinite}.orbit{animation:orbit 7s linear infinite}.bar{animation:grow 3.8s ease-in-out infinite}.type{animation:type 3.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g fill="#f4f9ff"><g transform="translate(174 0)">
+<rect x="-174" width="348" height="392" rx="24" fill="#080e21"/><ellipse cy="145" rx="180" ry="155" fill="url(#halo)"/><rect x="-174" width="348" height="272" rx="24" fill="url(#grid)"/>
+<g transform="translate(0 152)"><path d="M-132 64v10L0 125 132 74V64Z" fill="url(#c)" stroke="#688ce3"/><path d="M-132 64 0 10 132 64 0 117Z" fill="#152451" stroke="url(#a)" stroke-width="2"/><path class="pulse" d="M-110 64 0 20 110 64 0 108Z" stroke="#65eaff" fill="none"/><g class="float"><g transform="translate(-94 -56) skewY(-12)">
+<rect x="24" y="-20" width="160" height="140" rx="14" fill="url(#c)" stroke="#89dfff" stroke-width="2"/><rect x="12" y="-10" width="160" height="140" rx="14" fill="url(#b)" stroke="#89dfff" stroke-width="2"/><rect x="0" y="0" width="160" height="140" rx="14" fill="#10234b" stroke="#89dfff" stroke-width="2"/>
+<g transform="translate(24 33)"><circle r="11" fill="#153c5e"/><path class="pulse" style="animation-delay:-1.5s" d="M-6 0l5 5 9 -11" stroke="#72ffdb" stroke-width="4" fill="none"/><rect x="25" y="-3" width="87" height="6" rx="3" fill="url(#a)"/></g><g transform="translate(24 69)"><circle r="11" fill="#153c5e"/><path class="pulse" style="animation-delay:-1s" d="M-6 0l5 5 9 -11" stroke="#72ffdb" stroke-width="4" fill="none"/><rect x="25" y="-3" width="74" height="6" rx="3" fill="url(#a)"/></g><g transform="translate(24 105)"><circle r="11" fill="#153c5e"/><path class="pulse" style="animation-delay:-0.5s" d="M-6 0l5 5 9 -11" stroke="#72ffdb" stroke-width="4" fill="none"/><rect x="25" y="-3" width="61" height="6" rx="3" fill="url(#a)"/></g></g></g>
+<g transform="translate(72 19)"><g class="float" style="animation-delay:-2s"><circle r="36" fill="#103650" stroke="#68ffee" stroke-width="3"/><path d="M-16 0 -4 12 18 -13" fill="none" stroke="#75ffdf" stroke-linecap="round" stroke-width="7"/></g></g></g>
+<path d="M-145 293h290" stroke="#344264"/><text x="-145" y="337" font-size="34" font-weight="bold">AssetFlow</text><text x="-145" y="370" font-size="22" fill="#b2caeb">Asset management</text></g>
+<g transform="translate(540 0)">
+<rect x="-174" width="348" height="392" rx="24" fill="#080e21"/><ellipse cy="145" rx="180" ry="155" fill="url(#halo)"/><rect x="-174" width="348" height="272" rx="24" fill="url(#grid)"/>
+<g transform="translate(0 152)"><path d="M-132 64v10L0 125 132 74V64Z" fill="url(#c)" stroke="#688ce3"/><path d="M-132 64 0 10 132 64 0 117Z" fill="#152451" stroke="url(#a)" stroke-width="2"/><path class="pulse" d="M-110 64 0 20 110 64 0 108Z" stroke="#65eaff" fill="none"/><g class="float" style="animation-delay:-1s"><g transform="skewY(-7)"><rect x="-63" y="-108" width="140" height="202" rx="19" fill="url(#c)" stroke="#c6aaff" stroke-width="2"/><rect x="-76" y="-103" width="140" height="202" rx="19" fill="#0c1632" stroke="url(#a)" stroke-width="3"/><path d="M-25 -88h38M-23 84H9" stroke="#99beff" stroke-width="4"/>
+<rect x="-105" y="-59" width="129" height="51" rx="13" fill="url(#b)" stroke="#8ee9ff"/>
+<rect x="-28" y="6" width="132" height="52" rx="13" fill="url(#c)" stroke="#cdbbff"/>
+<g transform="translate(-88 -42)"><rect class="type" style="animation-delay:-3s" width="92" height="5" rx="2" fill="#d8faff"/></g><g transform="translate(-88 -24)"><rect class="type" style="animation-delay:-2.51s" width="61" height="5" rx="2" fill="#d8faff"/></g><g transform="translate(-11 24)"><rect class="type" style="animation-delay:-2.02s" width="92" height="5" rx="2" fill="#d8faff"/></g><g transform="translate(-11 41)"><rect class="type" style="animation-delay:-1.53s" width="61" height="5" rx="2" fill="#d8faff"/></g></g>
+<path class="pulse" d="M91 -96 Q95 -63 126 -60 Q95 -56 91 -24 Q87 -56 56 -60 Q87 -63 91 -96" fill="#74fff1"/></g></g>
+<path d="M-145 293h290" stroke="#344264"/><text x="-145" y="337" font-size="34" font-weight="bold">Nemo</text><text x="-145" y="370" font-size="22" fill="#b2caeb">Streaming AI chat</text></g>
+<g transform="translate(906 0)">
+<rect x="-174" width="348" height="392" rx="24" fill="#080e21"/><ellipse cy="145" rx="180" ry="155" fill="url(#halo)"/><rect x="-174" width="348" height="272" rx="24" fill="url(#grid)"/>
+<g transform="translate(0 152)"><path d="M-132 64v10L0 125 132 74V64Z" fill="url(#c)" stroke="#688ce3"/><path d="M-132 64 0 10 132 64 0 117Z" fill="#152451" stroke="url(#a)" stroke-width="2"/><path class="pulse" d="M-110 64 0 20 110 64 0 108Z" stroke="#65eaff" fill="none"/><g transform="translate(-60 -4) skewY(-12)"><g transform="translate(0 65)"><g class="bar" style="animation-delay:-0.5s"><path d="M-14 0V-70L0 -63V7Z" fill="url(#b)"/><path d="M0 7V-63L14 -70V0Z" fill="#2964a3"/><path d="M-14 -70l14 -7 14 7 -14 7Z" fill="#73fff0"/></g></g><g transform="translate(40 65)"><g class="bar" style="animation-delay:-1.05s"><path d="M-14 0V-123L0 -116V7Z" fill="url(#c)"/><path d="M0 7V-116L14 -123V0Z" fill="#5643aa"/><path d="M-14 -123l14 -7 14 7 -14 7Z" fill="#d7b6ff"/></g></g><g transform="translate(80 65)"><g class="bar" style="animation-delay:-1.6s"><path d="M-14 0V-89L0 -82V7Z" fill="url(#b)"/><path d="M0 7V-82L14 -89V0Z" fill="#2964a3"/><path d="M-14 -89l14 -7 14 7 -14 7Z" fill="#73fff0"/></g></g><g transform="translate(120 65)"><g class="bar" style="animation-delay:-2.1500000000000004s"><path d="M-14 0V-159L0 -152V7Z" fill="url(#b)"/><path d="M0 7V-152L14 -159V0Z" fill="#2964a3"/><path d="M-14 -159l14 -7 14 7 -14 7Z" fill="#73fff0"/></g></g></g></g>
+<path d="M-145 293h290" stroke="#344264"/><text x="-145" y="337" font-size="34" font-weight="bold">StatBot Pro</text><text x="-145" y="370" font-size="22" fill="#b2caeb">Data exploration</text></g></g></svg>
